@@ -70,11 +70,12 @@ def parsing_logs(file_name: str)->list:
 
 # print(parsing_logs("logs/access_invalid.log"))
 
-def lst_to_dct (lst_lines):
+def lst_to_dct (lst_lines: list)->dict:
     """Создаёт словарь из валидных строк лога."""
     dct_logs = {}
     for num, l in enumerate(lst_lines):
         parts = l.split()
+        # Добавляем к каждой нумерованной строке все элементы словаря
         dct_logs[num] = {}
         if len(parts) == 7:
             dct_logs[num]['date'] = parts[0]
