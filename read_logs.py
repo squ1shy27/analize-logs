@@ -1,4 +1,8 @@
+
 from datetime import *
+
+import main
+
 
 def parsing_logs(file_name: str)->list:
     dct_logs = {}
@@ -87,6 +91,7 @@ def lst_to_dct (lst_lines: list)->dict:
             dct_logs[num]['duration_ms'] = parts[6]
     return dct_logs
 
-lst_lines_log = parsing_logs("logs/access_invalid.log")
 
-print(lst_to_dct(lst_lines_log))
+# if __name__ == '__main__':
+#     lst_lines_log = parsing_logs("logs/access_invalid.log")
+#     print(lst_to_dct(lst_lines_log))
