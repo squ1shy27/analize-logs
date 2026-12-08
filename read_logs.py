@@ -5,12 +5,14 @@ import main
 
 
 def parsing_logs(file_name: str)->list:
-    dct_logs = {}
+
     with open(file_name) as f:
         lines = f.readlines()
         lst_lines = []
+
         # bad_lst_lines = []
         for line in lines:
+
             line = line.strip()
             part = line.split()
             # print(part)
@@ -55,43 +57,25 @@ def parsing_logs(file_name: str)->list:
             except ValueError:
                 # bad_lst_lines.append(line)
                 continue
+            dct_line = {}
+            dct_line['date'] = date_log
+            dct_line['time'] = time_log
+            dct_line['level'] = level
+            dct_line['method'] = method
+            dct_line['endpoint'] = endpoint
+            dct_line['status_code'] = status
+            dct_line['duration_ms'] = time_end
+            # Добавление в список словаря сформированного из строк лога
+            lst_lines.append(dct_line)
 
-            lst_lines.append(line)
 
 
 
-        #
-        # print(lst_lines)
-
-            # print(line)
-
-        # print(bad_lst_lines)
         return lst_lines
-        # for line in lines:
-        #     line = line.split()
-        #     print(line)
 
 
-# print(parsing_logs("logs/access_invalid.log"))
-
-def lst_to_dct (lst_lines: list)->dict:
-    """Создаёт словарь из валидных строк лога."""
-    dct_logs = {}
-    for num, l in enumerate(lst_lines):
-        parts = l.split()
-        # Добавляем к каждой нумерованной строке все элементы словаря
-        dct_logs[num] = {}
-        if len(parts) == 7:
-            dct_logs[num]['date'] = parts[0]
-            dct_logs[num]['time'] = parts[1]
-            dct_logs[num]['level'] = parts[2]
-            dct_logs[num]['method'] = parts[3]
-            dct_logs[num]['endpoint'] = parts[4]
-            dct_logs[num]['status_code'] = parts[5]
-            dct_logs[num]['duration_ms'] = parts[6]
-    return dct_logs
 
 
-# if __name__ == '__main__':
-#     lst_lines_log = parsing_logs("logs/access_invalid.log")
-#     print(lst_to_dct(lst_lines_log))
+if __name__ == '__main__':
+    print(parsing_logs("logs/access_invalid.log"))
+
