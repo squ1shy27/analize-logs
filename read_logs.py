@@ -1,11 +1,8 @@
-
 from datetime import *
-
-import main
 
 
 def parsing_logs(file_name: str)->list:
-
+    """Функция для парсинга строк лога"""
     with open(file_name) as f:
         lines = f.readlines()
         lst_lines = []
@@ -57,7 +54,7 @@ def parsing_logs(file_name: str)->list:
             except ValueError:
                 # bad_lst_lines.append(line)
                 continue
-            dct_line = {}
+            dct_line = dict()
             dct_line['date'] = date_log
             dct_line['time'] = time_log
             dct_line['level'] = level
