@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6b343ba1-076a-48b5-9767-e0f1f9827b01" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/logs/access_invalid.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/access_invalid.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/read_logs.py" beforeDir="false" afterPath="$PROJECT_DIR$/read_logs.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -28,6 +29,65 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000862" />
+      <entry key="S2" value="1.0015046265269945" />
+      <entry key="S5" value="1.2360225675064789" />
+      <entry key="S10" value="2.513627345703286" />
+      <entry key="S30" value="7.471089527997086" />
+      <entry key="S60" value="12.074572509670645" />
+      <entry key="M2" value="17.9520083904681" />
+      <entry key="M5" value="26.818904414834577" />
+      <entry key="M10" value="32.76722101199833" />
+      <entry key="M15" value="35.6794285722127" />
+      <entry key="M30" value="39.52973181561213" />
+      <entry key="H1" value="42.000010614379924" />
+      <entry key="H2" value="43.42353818204895" />
+      <entry key="H4" value="44.19117448565407" />
+      <entry key="D1" value="44.86219955271682" />
+      <entry key="W1" value="44.980238999534286" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="8.737219310703562E-234" />
+      <entry key="S2" value="5.4367993997514695E-59" />
+      <entry key="S5" value="4.944670124906698E-24" />
+      <entry key="S10" value="2.2236614231727575E-12" />
+      <entry key="S30" value="1.3052375336565427E-4" />
+      <entry key="S60" value="0.011424699268061904" />
+      <entry key="M2" value="0.10688638485823118" />
+      <entry key="M5" value="0.4088546631286472" />
+      <entry key="M10" value="0.639417440432029" />
+      <entry key="M15" value="0.7422034779828804" />
+      <entry key="M30" value="0.8615123202734137" />
+      <entry key="H1" value="0.9281768798420982" />
+      <entry key="H2" value="0.9634193686251583" />
+      <entry key="H4" value="0.981539285319318" />
+      <entry key="D1" value="0.9968992771565118" />
+      <entry key="W1" value="0.9995564498196197" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8585654364377537" />
+      <entry key="MS500" value="0.9699619103418184" />
+      <entry key="S2" value="0.9938932564203964" />
+      <entry key="S5" value="1.231621799295541" />
+      <entry key="S10" value="2.506787332013442" />
+      <entry key="S30" value="7.449216182824808" />
+      <entry key="S60" value="12.040394913823562" />
+      <entry key="M2" value="18.00131090279338" />
+      <entry key="M5" value="27.18179793499974" />
+      <entry key="M10" value="33.376337229066436" />
+      <entry key="M15" value="36.39919106864015" />
+      <entry key="M30" value="40.37862212034004" />
+      <entry key="H1" value="42.92144782771043" />
+      <entry key="H2" value="44.383467361915436" />
+      <entry key="H4" value="45.17093665340839" />
+      <entry key="D1" value="45.85879801621986" />
+      <entry key="W1" value="45.97975236019384" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7,
   &quot;fromUser&quot;: false
@@ -48,8 +108,12 @@
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;git-widget-placeholder&quot;: &quot;kiril__pr&quot;,
     &quot;last_opened_file_path&quot;: &quot;/home/kirill/PycharmProjects/PythonProject9/analize-logs&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
@@ -59,7 +123,7 @@
       <recent name="$PROJECT_DIR$/logs" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.main">
+  <component name="RunManager" selected="Python.read_logs">
     <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="analize-logs" />
       <option name="ENV_FILES" value="" />
@@ -73,8 +137,8 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -97,8 +161,8 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/read_logs.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -110,15 +174,15 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.main" />
         <item itemvalue="Python.read_logs" />
+        <item itemvalue="Python.main" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
       </set>
     </attachedChunks>
   </component>
