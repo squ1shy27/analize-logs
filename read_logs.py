@@ -1,11 +1,11 @@
 from datetime import datetime
 
 # Список все уровней логирования
-levels = ['INFO', 'WARNING', 'ERROR', 'CRITICAL']
+levels = {'INFO', 'WARNING', 'ERROR', 'CRITICAL', 'DEBUG', 'OPTIONAL'}
 # Список HTTP методов
-methods = ['GET', 'POST', 'PUT', 'DELETE', 'PATCH']
+methods = {'GET', 'POST', 'PUT', 'DELETE', 'PATCH'}
 # Список всех возможных статус кодов
-http_status_codes = [
+http_status_codes = {
     100, 101, 102, 103,
     200, 201, 202, 203, 204, 205, 206, 207, 208, 226,
     300, 301, 302, 303, 304, 305, 307, 308,
@@ -13,7 +13,7 @@ http_status_codes = [
     411, 412, 413, 414, 415, 416, 417, 418, 421, 422, 423,
     424, 425, 426, 428, 429, 431, 451,
     500, 501, 502, 503, 504, 505, 506, 507, 508, 510, 511,
-]
+}
 
 def parse_lines(line: str)-> dict | None:
     """Функция  парсинга строк и проверка на валидность"""
@@ -71,14 +71,16 @@ def parse_lines(line: str)-> dict | None:
 
 
 
-    record = dict()
-    record['date'] = date_log
-    record['time'] = time_log
-    record['level'] = level
-    record['method'] = method
-    record['endpoint'] = endpoint
-    record['status_code'] = status
-    record['duration_ms'] = durations_ms
+    record = {
+        'date': date_log,
+              'time': time_log,
+              'level': level,
+              'method': method,
+              'endpoint': endpoint,
+              'status_code': status,
+              'duration_ms': durations_ms
+              }
+
 
     return record
 
