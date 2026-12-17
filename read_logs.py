@@ -53,8 +53,6 @@ def parse_line(line: str)-> dict | None:
     if durations_ms < 0:
         return None
 
-
-
     record = {
             'date': date_log,
             'time': time_log,
