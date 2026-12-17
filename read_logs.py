@@ -10,7 +10,6 @@ def parse_line(line: str)-> dict | None:
     """Функция  парсинга строк и проверка на валидность"""
 
     part = line.split()
-    # Отсеивание строк менее с чем 7 параметрами или более
     if len(part) != 7:
         return None
 
