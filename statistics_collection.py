@@ -60,14 +60,14 @@ def find_the_slowest(file_name: str)-> list[dict] | None:
             endpoints.append(second_record)
     return endpoints
 
-def calculate_precent(file_name: str, status_code: int =500, level: str='ERROR')-> float | None:
+def calculate_precent(file_name: str, status_code_begin: int=5, level: str='ERROR')-> float | None:
     """Функция для подсчета процент запросов с ошибкой по 500 статус коду"""
     parsed_logs = parse_logs(file_name)
     if not parsed_logs:
         return None
     count_errors = 0
     for record in parsed_logs:
-        if record['status_code'] == status_code and record['level'] == level:
+        if str(record['status_code']).startswith(str(status_code_begin))  and record['level'] == level:
             count_errors += 1
     return round(count_errors / len(parsed_logs) * 100, 2)
 
