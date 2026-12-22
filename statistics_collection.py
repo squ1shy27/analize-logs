@@ -13,7 +13,7 @@ def count_requests_by_status(file_name: str)-> dict:
         status_counts[record] = status_counts.get(record, 0) + 1
     return status_counts
 
-def find_the_most_popular_endpoint(file_name: str)-> list[str]:
+def find_most_popular_endpoint(file_name: str)-> list[str]:
     """Поиск самого популярного эндопинта"""
     parsed_logs = parse_logs(file_name)
     popular_endpoints = []
@@ -42,3 +42,13 @@ def find_average_time(file_name: str)-> float:
     return average_time / count_durations
 
 # print(find_average_time('logs/test_access.log'))
+
+def find_the_slowest(file_name: str)-> int:
+    """Поиск самого медленного запроса"""
+    parsed_logs = parse_logs(file_name)
+    durations = []
+    for record in parsed_logs:
+        record = record['duration_ms']
+        durations.append(record)
+    return max(durations)
+# print(find_the_slowest('logs/test_access.log'))
